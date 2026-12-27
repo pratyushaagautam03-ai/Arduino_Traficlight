@@ -1,2 +1,2 @@
 # Arduino_Traficlight
-My first arduino project a traffic light using three leds learned from a youtube tutorial
+This traffic light system was made using three LEDs—red, yellow, and green. A breadboard was used to place the LEDs, and the shorter leg(negative terminal) of each LED was connected to Arduino's Ground(GND). The longer leg(positive terminal) of each LED was connected through a resistor to Arduino pins: red to Pin 13, yellow to Pin 12, and green to Pin 11. After the connections were checked, code was written in Arduino IDE and uploaded to the board. After that, the traffic light system worked.
